@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genre-classifier"
+version = "0.1.0"
+description = "GTZAN music genre classification with a CNN, XGBoost, and a logistic-regression stack"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Sanjeev Kumar" }]
+dynamic = ["dependencies"]
+
+[project.scripts]
+genre-classifier = "genre_classifier.cli:main"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["genre_classifier*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
