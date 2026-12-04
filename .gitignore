@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+dist/
+build/
+
+# Local notebooks and experiments
+.ipynb_checkpoints/
+
+# Dataset, credentials, and trained weights. Do not commit these.
+data/
+artifacts/
+kaggle.json
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.wav
+*.au
+*.mp3
+
+.DS_Store
